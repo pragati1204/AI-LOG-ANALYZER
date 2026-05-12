@@ -8,7 +8,6 @@ app = FastAPI()
 
 DB_NAME = "logs.db"
 
-# ---------------- INIT DB ----------------
 def init_db():
     conn = sqlite3.connect(DB_NAME)
     cur = conn.cursor()
@@ -25,7 +24,6 @@ def init_db():
 
 init_db()
 
-# ---------------- LOG GENERATOR ----------------
 def generate_logs():
     severities = ["INFO", "WARNING", "ERROR"]
     messages = [
@@ -52,12 +50,11 @@ def generate_logs():
         conn.commit()
         conn.close()
 
-        time.sleep(1.5)  # simulate real-time logs
-
-# run generator in background
+        time.sleep(1.5)  
+        
 threading.Thread(target=generate_logs, daemon=True).start()
 
-# ---------------- API ----------------
+
 @app.get("/logs")
 def get_logs():
     conn = sqlite3.connect(DB_NAME)
