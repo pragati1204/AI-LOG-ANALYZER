@@ -1,0 +1,10 @@
+2026-05-12 10:01:23 INFO User login success user_id=4821
+2026-05-12 10:01:25 ERROR db_connection timeout host=10.0.0.12
+2026-05-12 10:01:27 INFO cache refreshed module=auth
+2026-05-12 10:01:30 WARNING memory usage 82% threshold=80%
+2026-05-12 10:01:33 ERROR api_gateway 504 timeout request=/login
+2026-05-12 10:01:35 INFO retry attempt initiated service=db
+2026-05-12 10:01:38 WARNING disk usage 87% partition=/var
+2026-05-12 10:01:40 ERROR authentication failed user_id=4821
+2026-05-12 10:01:42 INFO session expired cleanup started
+2026-05-12 10:01:45 WARNING latency spike detected service=auth
