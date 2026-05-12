@@ -1,17 +1,17 @@
-# 🚀 Real-Time Observability System
+#  Real-Time Observability System
 
 A real-time log monitoring and observability system built using **FastAPI, SQLite, and Streamlit**, designed to simulate production-style system monitoring with live analytics, incident detection, and system health visualization.
 
 ---
 
-## 📌 Problem Statement
+##  Problem Statement
 
 Modern systems generate large volumes of logs, but manually analyzing them is inefficient and unreliable.  
 This project simulates an **observability pipeline** that continuously processes logs, detects anomalies, and provides real-time insights into system behavior.
 
 ---
 
-## ⚙️ System Architecture
+##  System Architecture
 
 SQLite Database (logs.db)
         ↓
@@ -23,7 +23,7 @@ Real-Time Analytics + Incident Detection Engine
 
 ---
 
-## ✨ Features
+## Features
 
 - SQLite-based persistent log storage
 - Real-time dashboard with auto-refresh
@@ -36,7 +36,7 @@ Real-Time Analytics + Incident Detection Engine
 
 ---
 
-## 🛠️ Tech Stack
+##  Tech Stack
 
 - Python
 - FastAPI
@@ -47,7 +47,7 @@ Real-Time Analytics + Incident Detection Engine
 
 ---
 
-## 🔄 How It Works
+##  How It Works
 
 1. Logs are stored in a SQLite database  
 2. FastAPI exposes logs via a REST endpoint  
@@ -58,7 +58,7 @@ Real-Time Analytics + Incident Detection Engine
 
 ---
 
-## 🚨 Incident Detection Logic
+##  Incident Detection Logic
 
 The system flags incidents when:
 - A specific error repeats multiple times
@@ -67,7 +67,7 @@ The system flags incidents when:
 
 ---
 
-## 📊 Dashboard Insights
+##  Dashboard Insights
 
 - System Health Score
 - Live log stream
@@ -78,7 +78,7 @@ The system flags incidents when:
 
 ---
 
-## 🚀 Installation
+##  Installation
 
 ```bash
 git clone https://github.com/pragati1204/AI-LOG-ANALYZER.git
